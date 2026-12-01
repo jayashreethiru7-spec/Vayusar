@@ -1,0 +1,10 @@
+{
+  "name": "VayuSAR Disaster Intelligence",
+  "description": "Agentic AI disaster early-warning, UAV/satellite infrastructure damage detection, georeferencing, and Live API point-and-edit response system.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
